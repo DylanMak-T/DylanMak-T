@@ -1,3 +1,7 @@
+# Welcome to my page!
+
+If you're curious about me, I have a letter for you. ✉️
+
 [![Personal Website · 点击拆信，进入个人网站](./portfolio.png)](https://dylanmak-t.github.io/#open)
 
 <p align="center">
