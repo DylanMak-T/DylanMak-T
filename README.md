@@ -1,7 +1,7 @@
-[![麦浩天 Dylan · AI 产品经理，点击进入作品集](./portfolio.png)](https://dylanmak-t.github.io/)
+[![麦浩天 Dylan · AI 产品经理，点击拆信，进入作品集](./portfolio.png)](https://dylanmak-t.github.io/#open)
 
 <p align="center">
-  <a href="https://dylanmak-t.github.io/"><strong>作品集 ↗</strong></a> ·
+  <a href="https://dylanmak-t.github.io/#open"><strong>作品集 ↗</strong></a> ·
   <a href="https://dylanmak-t.github.io/#projects">项目</a> ·
   <a href="https://dylanmak-t.github.io/#skills-tools">Skills &amp; Tools</a> ·
   <a href="https://dylanmak-t.github.io/#articles">文章</a>
