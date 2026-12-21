@@ -1,4 +1,4 @@
-[![麦浩天 Dylan · AI 产品经理，点击拆信，进入作品集](./portfolio.png)](https://dylanmak-t.github.io/#open)
+[![Personal Website · 点击拆信，进入个人网站](./portfolio.png)](https://dylanmak-t.github.io/#open)
 
 <p align="center">
   <a href="https://dylanmak-t.github.io/#open"><strong>作品集 ↗</strong></a> ·
