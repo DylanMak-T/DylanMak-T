@@ -1,5 +1,10 @@
 # Welcome to my page!
 
+[![Portfolio](https://img.shields.io/website?url=https%3A%2F%2Fdylanmak-t.github.io%2F&label=Portfolio&logo=githubpages&logoColor=white&up_message=online&up_color=137969)](https://dylanmak-t.github.io/#open)
+[![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDylanMak-T&query=%24.public_repos&label=Public%20repos&color=6B55AA&logo=github)](https://github.com/DylanMak-T?tab=repositories)
+[![Stars](https://img.shields.io/github/stars/DylanMak-T?style=flat&label=Stars&color=AC6500&logo=github)](https://github.com/DylanMak-T?tab=repositories&sort=stargazers)
+[![Followers](https://img.shields.io/github/followers/DylanMak-T?label=Followers&logo=github&color=3267AD)](https://github.com/DylanMak-T?tab=followers)
+
 If you're curious about me, I have a letter for you. ✉️
 
 [![Personal Website · 点击拆信，进入个人网站](./portfolio.png)](https://dylanmak-t.github.io/#open)
